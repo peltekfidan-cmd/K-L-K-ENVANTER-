@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesyonel Kişilik ve Çalışma Tarzı Envanteri</title>
+
+    <!-- Sosyal Medya ve LinkedIn Önizleme Etiketleri -->
+    <meta name="description" content="20 iş hayatı senaryosu üzerinden karar alma, liderlik, iletişim ve süreç yönetimi eğilimlerinizi ölçün. Baskın profilinizi, güçlü yönlerinizi ve gelişim alanlarınızı içeren kişisel raporunuzu anında alın.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Profesyonel Kişilik ve Çalışma Tarzı Envanteri (20 Soru)">
+    <meta property="og:description" content="Stratejik, Sonuç Odaklı, İlişki Odaklı ve Sistem Odaklı boyutlarda çalışma tarzınızı keşfedin. Test sonunda radar grafikli kişisel geri bildirim raporunuzu görüntüleyin.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Yazı Tipi -->
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#090f1d',
+                            900: '#0f172a',
+                            800: '#1e293b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .bar-animate {
+            transition: width 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* PDF / Yazdırma Stilleri */
+        @media print {
+            @page {
+                size: A4;
+                margin: 14mm;
+            }
+            body {
+                background-color: #ffffff !important;
+                color: #0f172a !important;
+                padding: 0 !important;
+                display: block !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-card {
+                box-shadow: none !important;
+                border: 1px solid #cbd5e1 !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
+                margin-bottom: 14px !important;
+            }
+            .print-header-bg {
+                background: #0f172a !important;
+                color: #ffffff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .print-exact {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            main {
+                max-width: 100% !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col items-center justify-center p-4 sm:p-6">
+
+    <!-- Ana Kapsayıcı -->
+    <main class="w-full max-w-3xl mx-auto">
+
+        <!-- ==================== 1. GİRİŞ EKRANI ==================== -->
+        <section id="start-screen" class="bg-white rounded-2xl shadow-sm border border-slate-200/90 overflow-hidden fade-in">
+            <!-- Üst Kurumsal Bant -->
+            <div class="bg-navy-900 px-6 sm:px-10 py-8 text-white">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-teal-300 text-xs font-semibold tracking-wide uppercase mb-4">
+                    <span>Kurumsal Değerlendirme</span>
+                    <span>•</span>
+                    <span>20 Senaryo</span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight mb-3">
+                    Profesyonel Kişilik ve Çalışma Tarzı Envanteri
+                </h1>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
+                    20 iş hayatı senaryosu üzerinden karar alma, liderlik, iletişim ve süreç yönetimi eğilimlerini ölçer. Ortalama süre: 4-5 dakika.
+                </p>
+            </div>
+
+            <div class="p-6 sm:p-10">
+                <!-- 4 Boyut Özeti -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
+                        <div class="w-2.5 h-2.5 rounded-full bg-navy-900 mt-1.5 shrink-0"></div>
+                        <div>
+                            <h2 class="text-sm font-bold text-navy-900">Stratejik &amp; Analitik</h2>
+                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Veri odaklı karar alma, kök neden analizi ve büyük resim perspektifi.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
+                        <div class="w-2.5 h-2.5 rounded-full bg-emerald-600 mt-1.5 shrink-0"></div>
+                        <div>
+                            <h2 class="text-sm font-bold text-navy-900">Sonuç &amp; İcra Odaklı</h2>
+                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Hızlı aksiyon, hedef odaklılık ve belirsizlik altında inisiyatif alma.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
+                        <div class="w-2.5 h-2.5 rounded-full bg-teal-600 mt-1.5 shrink-0"></div>
+                        <div>
+                            <h2 class="text-sm font-bold text-navy-900">İlişki &amp; Etki Odaklı</h2>
+                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Paydaş yönetimi, ikna gücü, ekip uyumu ve empati temelli liderlik.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
+                        <div class="w-2.5 h-2.5 rounded-full bg-slate-500 mt-1.5 shrink-0"></div>
+                        <div>
+                            <h2 class="text-sm font-bold text-navy-900">Sistem &amp; Süreç Odaklı</h2>
+                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Kalite standardı, sürdürülebilir planlama ve risk kontrol disiplini.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- İsteğe Bağlı Katılımcı Adı -->
+                <div class="mb-7">
+                    <label for="participant-name" class="block text-sm font-semibold text-navy-900 mb-2">
+                        Adınız Soyadınız <span class="text-slate-400 font-normal">(Rapor başlığında görünmesi için - isteğe bağlı)</span>
+                    </label>
+                    <input
+                        type="text"
+                        id="participant-name"
+                        maxlength="60"
+                        placeholder="Örn. Ahmet Yılmaz"
+                        class="w-full px-4 py-3.5 rounded-xl border border-slate-300 text-navy-900 placeholder-slate-400 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600 transition-all"
+                    >
+                </div>
+
+                <!-- Başlat Butonu -->
+                <button id="start-btn" type="button" class="w-full py-4 px-6 bg-navy-900 hover:bg-navy-800 active:scale-[0.99] text-white font-semibold text-base rounded-xl shadow-sm transition-all flex items-center justify-center gap-2">
+                    <span>Envantere Başla</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== 2. SORU EKRANI ==================== -->
+        <section id="quiz-screen" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200/90 overflow-hidden fade-in">
+            <!-- Üst İlerleme Alanı -->
+            <div class="px-5 sm:px-8 pt-5 pb-4 border-b border-slate-100 bg-slate-50/70">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                    <div class="flex items-center gap-2.5">
+                        <span id="question-counter" class="text-sm font-bold text-navy-900">Soru 1 / 20</span>
+                        <span class="text-slate-300">•</span>
+                        <span id="topic-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-semibold bg-teal-50 text-teal-800 border border-teal-200/70">
+                            Kriz Yönetimi
+                        </span>
+                    </div>
+                    <span id="progress-percent" class="text-xs font-semibold text-slate-500">%5</span>
+                </div>
+                <div class="w-full bg-slate-200/80 rounded-full h-2 overflow-hidden">
+                    <div id="progress-bar" class="bg-teal-600 h-2 rounded-full transition-all duration-300 ease-out" style="width: 5%"></div>
+                </div>
+            </div>
+
+            <!-- Soru Gövdesi -->
+            <div class="p-5 sm:p-8">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">İş Hayatı Senaryosu</p>
+                <h2 id="question-text" class="text-base sm:text-lg font-bold text-navy-900 leading-relaxed mb-6"></h2>
+
+                <!-- Seçenekler (A/B/C/D harfleri gösterilmez) -->
+                <div id="options-container" class="space-y-3 mb-8" role="radiogroup" aria-label="Senaryo seçenekleri"></div>
+
+                <!-- Alt Gezinme Butonları -->
+                <div class="flex items-center justify-between gap-3 pt-4 border-t border-slate-100">
+                    <button id="prev-btn" type="button" class="py-3.5 px-4 sm:px-5 rounded-xl border border-slate-200 text-slate-600 font-semibold text-sm sm:text-base hover:bg-slate-50 active:scale-[0.99] transition-all disabled:opacity-40 disabled:pointer-events-none flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                        <span>Önceki Soru</span>
+                    </button>
+
+                    <button id="next-btn" type="button" disabled class="flex-1 sm:flex-none sm:min-w-[200px] py-3.5 px-5 sm:px-6 rounded-xl bg-navy-900 hover:bg-navy-800 active:scale-[0.99] text-white font-semibold text-sm sm:text-base shadow-sm transition-all disabled:opacity-40 disabled:pointer-events-none flex items-center justify-center gap-1.5">
+                        <span id="next-btn-text">Sonraki Soru</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. TAMAMLANMA / RAPORLA EKRANI ==================== -->
+        <section id="complete-screen" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200/90 p-7 sm:p-12 text-center fade-in">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 flex items-center justify-center mx-auto mb-5">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">Değerlendirme Tamamlandı</p>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mb-3">
+                20 Senaryonun Tamamını Yanıtladınız
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-8">
+                Karar alma, liderlik, iletişim ve süreç yönetimi boyutlarındaki eğilimleriniz hesaplandı. Baskın profilinizi, güçlü yönlerinizi ve somut gelişim önerilerinizi içeren kişisel geri bildirim raporunuzu oluşturmak için aşağıdaki butona tıklayın.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <button id="generate-report-btn" type="button" class="w-full sm:w-auto sm:min-w-[240px] py-4 px-8 bg-teal-700 hover:bg-teal-800 active:scale-[0.99] text-white font-bold text-base rounded-xl shadow-sm transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    <span>Raporla</span>
+                </button>
+                <button id="review-answers-btn" type="button" class="w-full sm:w-auto py-4 px-6 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm sm:text-base rounded-xl transition-all">
+                    Yanıtlarıma Dön
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== 4. KİŞİSEL GERİ BİLDİRİM RAPORU EKRANI ==================== -->
+        <section id="report-screen" class="hidden space-y-5 fade-in">
+
+            <!-- Aksiyon Çubuğu (Yazdırmada Gizlenir) -->
+            <div class="no-print bg-white rounded-2xl shadow-sm border border-slate-200/90 p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5">
+                <button id="print-btn" type="button" class="py-3 px-4 bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                    </svg>
+                    <span>Raporu Yazdır / PDF Kaydet</span>
+                </button>
+
+                <button id="copy-summary-btn" type="button" class="py-3 px-4 bg-teal-700 hover:bg-teal-800 text-white font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path>
+                    </svg>
+                    <span id="copy-summary-text">LinkedIn İçin Özeti Kopyala</span>
+                </button>
+
+                <button id="restart-btn" type="button" class="py-3 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>Envanteri Tekrar Çöz</span>
+                </button>
+            </div>
+
+            <!-- Rapor Başlık Kartı -->
+            <div class="print-card bg-white rounded-2xl shadow-sm border border-slate-200/90 overflow-hidden">
+                <div class="print-header-bg bg-navy-900 px-6 sm:px-8 py-7 text-white">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300 mb-3">
+                        <span class="uppercase tracking-widest font-semibold text-teal-300">Profesyonel Kişilik ve Çalışma Tarzı Envanteri</span>
+                        <span id="report-date" class="font-medium"></span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">
+                        Kişisel Değerlendirme ve Geri Bildirim Raporu
+                    </h2>
+                    <p class="text-sm text-slate-300">
+                        Katılımcı: <span id="report-participant" class="font-semibold text-white">Katılımcı</span>
+                    </p>
+                </div>
+
+                <!-- Baskın ve Destekleyici Profil Rozetleri -->
+                <div class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50/70 border-b border-slate-100">
+                    <div class="print-exact p-4 rounded-xl bg-white border-2 border-navy-900/15 shadow-2xs">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full mb-2">Baskın Profil</span>
+                        <div id="dominant-title" class="text-lg sm:text-xl font-extrabold text-navy-900"></div>
+                        <div id="dominant-score" class="text-sm font-semibold text-slate-500 mt-0.5"></div>
+                    </div>
+                    <div class="print-exact p-4 rounded-xl bg-white border border-slate-200 shadow-2xs">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full mb-2">Destekleyici Profil</span>
+                        <div id="secondary-title" class="text-lg sm:text-xl font-extrabold text-navy-900"></div>
+                        <div id="secondary-score" class="text-sm font-semibold text-slate-500 mt-0.5"></div>
+                    </div>
+                </div>
+
+                <!-- 4 Boyutlu Dağılım & Radar Grafik -->
+                <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-base font-bold text-navy-900 mb-1">4 Boyutlu Çalışma Tarzı Dağılımı</h3>
+                        <p class="text-xs text-slate-500 mb-5">20 iş hayatı senaryosundaki tercihlerinizin yüzdesel dağılımı:</p>
+                        <div id="dimension-bars" class="space-y-4"></div>
+                    </div>
+                    <div class="flex flex-col items-center justify-center">
+                        <div id="radar-chart-container" class="w-full max-w-[300px]"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Genel Profil Özeti -->
+            <div class="print-card bg-white rounded-2xl shadow-sm border border-slate-200/90 p-6 sm:p-8">
+                <div class="flex items-center gap-2.5 mb-3">
+                    <div class="w-1.5 h-6 rounded-full bg-teal-600"></div>
+                    <h3 class="text-lg font-bold text-navy-900">Genel Profil Özeti</h3>
+                </div>
+                <p id="profile-summary-text" class="text-sm sm:text-base text-slate-700 leading-relaxed"></p>
+            </div>
+
+            <!-- Güçlü Yönler & Kör Noktalar -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="print-card bg-white rounded-2xl shadow-sm border border-emerald-200/90 p-6">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900">Öne Çıkan Güçlü Yönleriniz</h3>
+                    </div>
+                    <ul id="strengths-list" class="space-y-2.5 text-sm text-slate-700 leading-relaxed"></ul>
+                </div>
+
+                <div class="print-card bg-white rounded-2xl shadow-sm border border-amber-200/90 p-6">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900">Baskı ve Stres Altındaki Kör Noktalar</h3>
+                    </div>
+                    <ul id="blindspots-list" class="space-y-2.5 text-sm text-slate-700 leading-relaxed"></ul>
+                </div>
+            </div>
+
+            <!-- Gelişim Alanları ve Somut Eylem Önerileri -->
+            <div class="print-card bg-white rounded-2xl shadow-sm border border-slate-200/90 p-6 sm:p-8">
+                <div class="flex items-center gap-2.5 mb-4">
+                    <div class="w-1.5 h-6 rounded-full bg-navy-900"></div>
+                    <h3 class="text-lg font-bold text-navy-900">Gelişim Alanları ve Somut Eylem Önerileri</h3>
+                </div>
+                <div id="development-content" class="space-y-4 text-sm text-slate-700 leading-relaxed"></div>
+            </div>
+
+            <!-- İdeal Çalışma Ortamı ve İletişim Tarzı -->
+            <div class="print-card bg-white rounded-2xl shadow-sm border border-slate-200/90 p-6 sm:p-8">
+                <div class="flex items-center gap-2.5 mb-4">
+                    <div class="w-1.5 h-6 rounded-full bg-teal-600"></div>
+                    <h3 class="text-lg font-bold text-navy-900">İdeal Çalışma Ortamı ve İletişim Tarzı</h3>
+                </div>
+                <div id="environment-content" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700 leading-relaxed"></div>
+            </div>
+
+            <!-- Alt Bilgilendirme -->
+            <p class="text-xs text-slate-400 text-center pb-4">
+                Bu rapor, iş hayatı senaryolarına verilen yanıtlara dayalı kişisel farkındalık ve gelişim amaçlı bir değerlendirme özetidir.
+            </p>
+        </section>
+
+    </main>
+
+    <script>
+        /**
+         * 4 Temel Çalışma Tarzı Boyutu ve Detaylı Rapor İçerikleri
+         */
+        const DIMENSIONS = {
+            analitik: {
+                key: 'analitik',
+                name: 'Stratejik & Analitik',
+                shortName: 'Stratejik & Analitik',
+                color: '#0f172a',
+                barClass: 'bg-navy-900',
+                summaryCore: 'Karmaşık problemleri parçalara ayırarak kök nedeni hızla tespit eden, veri ve büyük resim odaklı bir karar alıcısınız. Duygusal dalgalanmaların yerine kanıt, mantık ve uzun vadeli etkiyi koymanız sizi kritik dönemeçlerde güvenilir bir referans noktası haline getirir.',
+                strengths: [
+                    'Belirsiz durumlarda veriyi ayrıştırıp doğru soruları sorma ve kök nedeni tespit etme beceriniz yüksektir.',
+                    'Kısa vadeli telaş yerine kararların orta ve uzun vadeli stratejik sonuçlarını öngörebilirsiniz.',
+                    'Duygusal önyargılardan bağımsız, objektif ve rasyonel değerlendirme yapabilirsiniz.',
+                    'Karmaşık iş modellerini, risk senaryolarını ve maliyet-fayda dengesini net biçimde kurgulayabilirsiniz.'
+                ],
+                blindspots: [
+                    'Mükemmel ve eksiksiz veriyi beklerken karar anını geciktirme (analiz felci) riski yaşayabilirsiniz.',
+                    'Yoğun stres altında aşırı eleştirel veya mesafeli bir üsluba kayarak ekip içi motivasyonu farkında olmadan düşürebilirsiniz.',
+                    'Hızlı aksiyon gerektiren operasyonel krizlerde teorik kusursuzluk arayışı hız kaybına yol açabilir.'
+                ],
+                dominantAction: 'Kritik olmayan kararlarda "%70 veri ile aksiyon alma" kuralını uygulayın. Analiz sürenize baştan net bir zaman sınırı koyarak hız ve derinlik dengesini koruyun.',
+                lowestGapTitle: 'Stratejik Derinlik ve Veri Doğrulama Kası',
+                lowestGapAction: 'Hızlı veya sezgisel karar almadan önce kendinize tek bir kontrol sorusu sorun: "Bu kararın 6 ay sonraki ikinci dereceden etkisi ne olur ve elimdeki en güçlü somut veri nedir?"',
+                idealEnv: 'Özerkliğin tanındığı, veriye dayalı karar kültürünün hakim olduğu, karmaşık problem çözme ve strateji geliştirme alanı sunan yapılar.',
+                commStyle: 'Net, kanıta dayalı, gereksiz detaydan arındırılmış ve yapılandırılmış iletişim. Sizinle çalışanların önce sonucu, ardından dayandığı veriyi sunması verimliliği artırır.'
+            },
+            sonuc: {
+                key: 'sonuc',
+                name: 'Sonuç & İcra Odaklı',
+                shortName: 'Sonuç & İcra',
+                color: '#059669',
+                barClass: 'bg-emerald-600',
+                summaryCore: 'Hedefe kilitlenen, belirsizlik altında inisiyatif almaktan çekinmeyen ve yüksek uygulama enerjisine sahip bir icra liderisiniz. Tıkanan süreçleri açma, hızlı karar alma ve somut çıktı üretme konusunda organizasyona güçlü bir ivme kazandırırsınız.',
+                strengths: [
+                    'Zaman baskısı ve kriz anlarında soğukkanlı kalıp hızlıca aksiyon üretebilirsiniz.',
+                    'Sorumluluk almaktan çekinmez, net hedefler koyarak ekibi somut çıktılara yönlendirirsiniz.',
+                    'Gereksiz bürokrasiyi ve uzayan tartışmaları aşarak işleri sonuçlandırma beceriniz yüksektir.',
+                    'Zorlu hedefler ve rekabetçi ortamlar performansınızı aşağı çekmek yerine daha da yükseltir.'
+                ],
+                blindspots: [
+                    'Hız ve sonuç baskısı altındayken kritik operasyonel detayları veya uzun vadeli riskleri gözden kaçırabilirsiniz.',
+                    'Kendi temponuzda ilerleyemeyen ekip arkadaşlarına karşı sabırsız davranma veya doğrudan kontrolü ele alma eğilimi gösterebilirsiniz.',
+                    'Sürecin insan ve iletişim boyutunu ihmal ederek paydaşlarda "dinlenmedik" hissi oluşturabilirsiniz.'
+                ],
+                dominantAction: 'Önemli kararları uygulamaya almadan önce ekibinizden en az bir kişinin "bu planda ne ters gidebilir?" sorusunu yanıtlamasına alan açın; bu 5 dakikalık duraklama büyük maliyetleri önler.',
+                lowestGapTitle: 'Hızlı İcra ve Kararlılık Kası',
+                lowestGapAction: 'Toplantı ve değerlendirme süreçlerinin sonunda mutlaka "kim, neyi, hangi tarihe kadar bitirecek?" maddesini netleştirerek fikirden aksiyona geçiş hızınızı artırın.',
+                idealEnv: 'Hedeflerin ve performans ölçütlerinin net olduğu, hızlı karar alınabilen, inisiyatifin ve somut başarının ödüllendirildiği dinamik ortamlar.',
+                commStyle: 'Doğrudan, kısa, çözüm ve hedef odaklı iletişim. Uzun girizgâhlar yerine somut seçenekler ve net aksiyon önerileriyle gelinmesini tercih edersiniz.'
+            },
+            iliski: {
+                key: 'iliski',
+                name: 'İlişki & Etki Odaklı',
+                shortName: 'İlişki & Etki',
+                color: '#0d9488',
+                barClass: 'bg-teal-600',
+                summaryCore: 'İnsanları ortak bir vizyon etrafında birleştiren, yüksek empati ve ikna gücüne sahip bir paydaş liderisiniz. Ekip içi güveni inşa etme, çatışmaları yapıcı zemine çekme ve kurum içi iş birliğini büyütme konusunda doğal bir etki alanınız vardır.',
+                strengths: [
+                    'Farklı bakış açılarını hızla okuyup ortak payda oluşturma ve ikna etme beceriniz çok güçlüdür.',
+                    'Ekip motivasyonunu yüksek tutar, psikolojik güven ortamı yaratarak insanların potansiyelini açığa çıkarırsınız.',
+                    'Departmanlar arası gerilimleri yumuşatıp yapıcı iş birliği köprüleri kurabilirsiniz.',
+                    'Müşteri, iş ortağı ve üst yönetimle uzun vadeli, güvene dayalı ilişkiler geliştirmekte başarılısınız.'
+                ],
+                blindspots: [
+                    'Uyum ve iyi ilişkileri koruma isteği nedeniyle zorlayıcı geri bildirimleri erteleme veya "hayır" demekte zorlanma eğilimi yaşayabilirsiniz.',
+                    'Herkesin onayını almaya çalışırken karar alma sürecini uzatabilir veya net sınırlar çizmekte zorlanabilirsiniz.',
+                    'Yoğun baskı altında eleştirileri kişisel algılama ve duygusal yük taşıma riski oluşabilir.'
+                ],
+                dominantAction: 'Zor konuşmalarda nezaket ile netliği ayırın: Kişiye karşı saygılı ve destekleyici kalırken, performans veya sınır konusunda beklentinizi tek bir açık cümleyle ifade edin.',
+                lowestGapTitle: 'Paydaş Yönetimi ve Etki Alanı Kası',
+                lowestGapAction: 'Teknik olarak haklı olduğunuz bir projeyi sunmadan önce kilit paydaşlarla 10 dakikalık bire bir ön görüşme yaparak onların önceliklerini dinleyin; kabul oranınız hızla artacaktır.',
+                idealEnv: 'Açık iletişimin, ekip çalışmasının, karşılıklı güvenin ve insan odaklı liderliğin değer gördüğü iş birlikçi kurum kültürleri.',
+                commStyle: 'Sıcak, kapsayıcı, diyalog ve hikâyeleştirme temelli iletişim. Kararların arkasındaki amacı ve insanlara etkisini konuşmak bağ kurmanızı kolaylaştırır.'
+            },
+            sistem: {
+                key: 'sistem',
+                name: 'Sistem & Süreç Odaklı',
+                shortName: 'Sistem & Süreç',
+                color: '#475569',
+                barClass: 'bg-slate-600',
+                summaryCore: 'Düzen, öngörülebilirlik ve sürdürülebilir kalite standardı inşa eden disiplinli bir sistem kurucusunuz. İşlerin kişilere bağlı kalmadan tıkır tıkır işlemesini sağlayan yapılar kurarak kurumun operasyonel güvenliğini garanti altına alırsınız.',
+                strengths: [
+                    'Yüksek dikkat, planlama disiplini ve tutarlılık sayesinde hata payını minimuma indirirsiniz.',
+                    'Karmaşık operasyonları tekrarlanabilir, ölçülebilir ve ölçeklenebilir süreçlere dönüştürebilirsiniz.',
+                    'Söz verilen tarihlere, kalite standartlarına ve kurumsal kurallara sadakatinizle yüksek güven verirsiniz.',
+                    'Riskleri henüz krize dönüşmeden erken aşamada fark edip önleyici kontrol mekanizmaları kurarsınız.'
+                ],
+                blindspots: [
+                    'Ani strateji değişiklikleri, belirsiz talimatlar veya plansız acil işler karşısında esnemekte zorlanabilirsiniz.',
+                    'Süreç ve prosedürlere aşırı bağlılık, istisnai durumlarda pratik çözümler üretmenizi yavaşlatabilir.',
+                    'Detaylara yoğunlaşırken bazen projenin genel ticari hızını veya büyük resmi gözden kaçırabilirsiniz.'
+                ],
+                dominantAction: 'Kurduğunuz süreçlere "istisna ve hızlı geçiş protokolü" ekleyin. Her şeyin %100 planlı olmadığı durumlarda küçük pilot denemelerle kontrollü esneklik pratiği yapın.',
+                lowestGapTitle: 'Süreç Disiplini ve Sürdürülebilirlik Kası',
+                lowestGapAction: 'Tekrarlayan işlerinizde hafızaya güvenmek yerine 5 maddelik basit bir kontrol listesi (checklist) oluşturun; bu küçük alışkanlık hem hata oranını düşürür hem zihinsel yükünüzü hafifletir.',
+                idealEnv: 'Rol ve sorumlulukların net tanımlandığı, kalite standartlarına saygı duyulan, planlı ve sürdürülebilir büyüme odaklı kurumsal yapılar.',
+                commStyle: 'Düzenli, yazılı, net beklentiler ve tarihler içeren iletişim. Kararların kayıt altına alınması ve adımların açıkça tanımlanması iş birliğini güçlendirir.'
+            }
+        };
+
+        /**
+         * 20 Profesyonel İş Hayatı Senaryosu
+         */
+        const QUESTIONS = [
+            {
+                topic: 'Kriz Yönetimi',
+                text: 'Önemli bir müşterinin teslimatından birkaç saat önce tedarik zincirinde beklenmedik bir aksama yaşandı. İlk tepkiniz ne olur?',
+                options: [
+                    { text: 'Sorunun tam olarak hangi halkadan kaynaklandığını ve toplam maliyet etkisini hızla analiz ederek en rasyonel alternatif rotayı seçerim.', dim: 'analitik' },
+                    { text: 'Zaman kaybetmeden en hızlı geçici çözümü devreye alır, teslimatı kurtardıktan sonra detaylı incelemeye geçerim.', dim: 'sonuc' },
+                    { text: 'Önce müşteriyi şeffaf biçimde bilgilendirip güveni korur, eş zamanlı olarak ekip içi koordinasyonu canlandırırım.', dim: 'iliski' },
+                    { text: 'Acil durum prosedürünü devreye alır, alternatif tedarikçileri standart kalite kriterlerine göre kontrol ederek adım adım ilerlerim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Belirsizlik Altında Karar Alma',
+                text: 'Yeni bir iş fırsatı için 48 saat içinde karar vermeniz gerekiyor ancak elinizdeki pazar verilerinin yalnızca yarısı net. Nasıl ilerlersiniz?',
+                options: [
+                    { text: 'Eksik veriler için en iyi ve en kötü senaryo modelleri kurar, risk-getiri dengesi mantıklıysa onay veririm.', dim: 'analitik' },
+                    { text: 'Fırsatı kaçırmamak için inisiyatif alır, hızlıca başlayıp sahadan gelecek geri bildirimlere göre yönü güncellerim.', dim: 'sonuc' },
+                    { text: 'Konuyu bilen kilit paydaşlar ve ekip arkadaşlarıyla hızlı bir beyin fırtınası yapıp ortak akılla karar veririm.', dim: 'iliski' },
+                    { text: 'Önce küçük bütçeli, sınırları net çizilmiş bir pilot uygulama önererek belirsizliği kontrollü biçimde test ederim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Çatışma Çözümü',
+                text: 'Ekibinizdeki iki deneyimli uzman, bir projenin yürütülme yöntemi konusunda sert bir görüş ayrılığına düştü ve iş yavaşladı. Yaklaşımınız ne olur?',
+                options: [
+                    { text: 'İki yaklaşımı da objektif kriterlere (maliyet, süre, etki) göre karşılaştırır ve verinin işaret ettiği seçeneği netleştiririm.', dim: 'analitik' },
+                    { text: 'Tartışmayı daha fazla uzatmadan projenin hedefine en hızlı hizmet eden kararı verir ve herkesi aksiyona döndürürüm.', dim: 'sonuc' },
+                    { text: 'İki tarafı ayrı ayrı dinleyip endişelerini anlar, ortak hedefleri hatırlatarak uzlaşabilecekleri bir orta yol kurarım.', dim: 'iliski' },
+                    { text: 'Projenin başlangıçta onaylanan kapsamına ve standart iş akışına dönerek kural çerçevesinde net bir sınır çizerim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Geri Bildirim Verme',
+                text: 'Son iki aydır performansı belirgin şekilde düşen ancak ekibe uzun yıllardır katkı sağlayan bir çalışanla görüşeceksiniz. Görüşmeyi nasıl kurgularsınız?',
+                options: [
+                    { text: 'Performans düşüşünü somut metrikler ve örneklerle ortaya koyar, kök nedeni birlikte analiz edip çözüm ararım.', dim: 'analitik' },
+                    { text: 'Beklentilerimi ve önümüzdeki 30 gün içinde görmem gereken net hedefleri açık, doğrudan ve tereddütsüz ifade ederim.', dim: 'sonuc' },
+                    { text: 'Önce bugüne kadar yaptığı katkıları takdir eder, kendisini zorlayan kişisel veya ekip içi bir durum olup olmadığını empatiyle dinlerim.', dim: 'iliski' },
+                    { text: 'Haftalık takip noktaları, net teslimat standartları ve ölçülebilir adımlar içeren yazılı bir gelişim planı oluştururum.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Delegasyon',
+                text: 'Kritik bir görevi ekibinizden birine devretmeniz gerekiyor. Delegasyon tarzınız hangisine daha yakındır?',
+                options: [
+                    { text: 'Görevin stratejik amacını ve karar kriterlerini detaylıca aktarır, yöntemi seçme alanını kendisine bırakırım.', dim: 'analitik' },
+                    { text: 'Ulaşılması gereken nihai hedefi ve teslim tarihini netleştirir, sonuca ulaşma hızına odaklanırım.', dim: 'sonuc' },
+                    { text: 'Kişinin bu görevden ne öğreneceğini ve güçlü yönlerini vurgulayarak motivasyonunu yükseltir, gerektiğinde yanında olurum.', dim: 'iliski' },
+                    { text: 'Adım adım beklentileri, ara kontrol tarihlerini ve kalite standartlarını netleştiren açık bir görev çerçevesi sunarım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Önceliklendirme',
+                text: 'Aynı hafta içinde üç farklı kritik teslimat çakıştı ve hepsini mevcut kaynakla aynı anda bitirmek mümkün değil. Hangisini önce seçersiniz?',
+                options: [
+                    { text: 'Üç işin kuruma yaratacağı uzun vadeli etki ve fırsat maliyetini hesaplayıp en yüksek değere sahip olanı öne alırım.', dim: 'analitik' },
+                    { text: 'En hızlı somut sonuç verecek ve darboğazı açacak kritik işi hemen bitirip diğerlerine hızla geçerim.', dim: 'sonuc' },
+                    { text: 'İlgili yöneticilerle şeffaf biçimde konuşup beklentileri hizalar, destek alabileceğim paydaşlarla iş yükünü paylaşırım.', dim: 'iliski' },
+                    { text: 'Bağımlılık sırasına ve sözleşme/takvim taahhütlerine göre net bir zaman çizelgesi çıkarıp disiplinle uygularım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Üst Yönetimle İletişim',
+                text: 'Üst yönetime yeni bir bütçe veya proje onayı için 15 dakikalık bir sunum yapacaksınız. Sunumun merkezine neyi koyarsınız?',
+                options: [
+                    { text: 'Pazar verileri, finansal geri dönüş (ROI) senaryoları ve olası risklerin analitik karşılaştırmasını.', dim: 'analitik' },
+                    { text: 'Projenin yaratacağı somut çıktıyı, ne kadar hızlı devreye alınacağını ve net hedef rakamlarını.', dim: 'sonuc' },
+                    { text: 'Projenin müşteriler, ekip ve kurum kültürü üzerindeki pozitif etkisini anlatan güçlü bir vizyon hikâyesini.', dim: 'iliski' },
+                    { text: 'Aşamalı uygulama takvimini, kaynak dağılımını, görev tanımlarını ve kontrol mekanizmalarını.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Ekip Motivasyonu',
+                text: 'Yoğun ve yorucu geçen bir çeyreğin ardından ekipte belirgin bir yorgunluk ve enerji düşüşü var. İlk hamleniz ne olur?',
+                options: [
+                    { text: 'Ekibin enerjisini en çok tüketen verimsiz iş kalemlerini tespit edip gereksiz yükleri sadeleştiririm.', dim: 'analitik' },
+                    { text: 'Yeni dönem için heyecan verici, net ve ulaşılabilir bir kısa vadeli hedef koyarak tekrar kazanma ivmesi yaratırım.', dim: 'sonuc' },
+                    { text: 'Bire bir ve ekip içi samimi sohbetlerle emeklerini takdir eder, dinlenme ve moral alanı açarım.', dim: 'iliski' },
+                    { text: 'İş yükü dağılımını ve öncelik sırasını yeniden dengeleyerek sürdürülebilir, öngörülebilir bir çalışma ritmi kurarım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Risk Yönetimi',
+                text: 'Şirket yeni bir bölgeye veya ürün grubuna girmeyi planlıyor. Hazırlık masasında en çok hangi konuya odaklanırsınız?',
+                options: [
+                    { text: 'Rekabet dinamikleri, birim ekonomi ve olası kırılma noktalarının derinlemesine analizine.', dim: 'analitik' },
+                    { text: 'Pazara rakiplerden önce girip ilk satış ve saha geri bildirimini en hızlı şekilde yakalamaya.', dim: 'sonuc' },
+                    { text: 'Yeni bölgedeki kilit iş ortakları, müşteriler ve saha ekibiyle güçlü güven ilişkileri kurmaya.', dim: 'iliski' },
+                    { text: 'Yasal gereklilikler, operasyonel altyapı, stok/lojistik standartları ve hata önleme kontrollerine.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Değişime Adaptasyon',
+                text: 'Üst yönetim, çalışma şeklinizi doğrudan değiştiren yeni bir yazılım ve organizasyon yapısına geçileceğini duyurdu. Tepkiniz ne olur?',
+                options: [
+                    { text: 'Değişikliğin arkasındaki stratejik mantığı ve uzun vadede hangi verimsizliği çözeceğini anlamaya odaklanırım.', dim: 'analitik' },
+                    { text: 'Yeni yapıya en hızlı adapte olanlardan biri olmaya çalışır, geçiş sürecinde ortaya çıkan fırsatları değerlendiririm.', dim: 'sonuc' },
+                    { text: 'Değişime direnen veya endişelenen çalışma arkadaşlarımı dinleyip onların da sürece uyum sağlamasına destek olurum.', dim: 'iliski' },
+                    { text: 'Yeni sistemin kurallarını, eğitim dokümanlarını ve iş akışındaki değişiklikleri eksiksiz öğrenip düzenli bir geçiş planlarım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Müzakere',
+                text: 'Önemli bir iş ortağıyla zorlu bir fiyat ve vade müzakeresindesiniz. Masadaki en güçlü kozunuz hangisi olur?',
+                options: [
+                    { text: 'Pazar kıyaslamaları, maliyet kırılımları ve her iki taraf için mantıklı alternatif senaryolar sunmak.', dim: 'analitik' },
+                    { text: 'Net sınırlarımı ve beklentimi baştan koyarak masadan en avantajlı anlaşmayla hızlıca kalkmaya odaklanmak.', dim: 'sonuc' },
+                    { text: 'Karşı tarafın gerçek önceliklerini anlayıp uzun vadeli kazan-kazan ilişkisi kuracak ortak bir zemin yaratmak.', dim: 'iliski' },
+                    { text: 'Sözleşme maddelerini, teslimat koşullarını ve olası ihtilaf durumlarını netleştiren sağlam bir çerçeve hazırlamak.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Kalite Standartları',
+                text: 'Büyük bir raporun veya teslimatın gönderilmesine 1 saat kala, sonucu kökten değiştirmeyen ancak teknik olarak kusurlu bir detay fark ettiniz. Ne yaparsınız?',
+                options: [
+                    { text: 'Kusurun karar alıcılar üzerindeki olası etki derecesini değerlendirir; kritik değilse not düşüp gönderir, kritikse düzeltirim.', dim: 'analitik' },
+                    { text: 'Teslim tarihini kaçırmamak için mevcut haliyle gönderir, gerekirse hemen ardından kısa bir güncelleme paylaşırım.', dim: 'sonuc' },
+                    { text: 'İlgili paydaşa durumu açıkça haber verip küçük bir ek süre ister, şeffaf iletişimle güveni korurum.', dim: 'iliski' },
+                    { text: 'Standartlarımızdan ödün vermemek için kusuru eksiksiz düzeltir, bir daha yaşanmaması için kontrol listesine eklerim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Zaman Baskısı',
+                text: 'İki hafta sürmesi planlanan bir proje, beklenmedik bir müşteri talebiyle 4 güne çekildi. İlk odak noktanız ne olur?',
+                options: [
+                    { text: 'Kapsamdaki hangi %20’lik çekirdek işin sonucun %80’ini ürettiğini belirleyip yalnızca en kritik parçalara odaklanırım.', dim: 'analitik' },
+                    { text: 'Hemen kolları sıvar, gereksiz tüm toplantıları iptal edip yüksek tempoyla doğrudan üretime geçerim.', dim: 'sonuc' },
+                    { text: 'Ekibi bir araya getirip durumu açıkça paylaşır, görev paylaşımı yaparak ortak bir seferberlik ruhu oluştururum.', dim: 'iliski' },
+                    { text: '4 günü saatlik ve günlük kilometre taşlarına bölerek kimin neyi hangi sırayla teslim edeceğini netleştiririm.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Yenilikçilik',
+                text: 'Ekibinizden biri mevcut çalışma düzenini kökten değiştirecek, daha önce denenmemiş iddialı bir fikir getirdi. Nasıl yaklaşırsınız?',
+                options: [
+                    { text: 'Fikrin varsayımlarını, ölçeklenebilirliğini ve mevcut sisteme göre somut avantajlarını sorgulayarak test ederim.', dim: 'analitik' },
+                    { text: 'Potansiyel görüyorsam vakit kaybetmeden hızlı bir prototip çıkarıp gerçek ortamda sonuç üretip üretmediğine bakarım.', dim: 'sonuc' },
+                    { text: 'Yaratıcı cesaretini takdir eder, fikri farklı departmanlardan kişilerle buluşturarak birlikte zenginleştiririm.', dim: 'iliski' },
+                    { text: 'Mevcut operasyonu riske atmadan fikri kontrollü bir alanda, net başarı kriterleriyle denemek için plan kurarım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Proje Başlangıcı',
+                text: 'Sıfırdan kurulan yeni bir projenin liderliği size verildi. İlk haftada enerjinizi en çok neye ayırırsınız?',
+                options: [
+                    { text: 'Projenin çözeceği temel problemi, başarı metriklerini ve olası darboğazları netleştirmeye.', dim: 'analitik' },
+                    { text: 'İlk somut çıktıyı en kısa sürede üretecek hızlı kazanım (quick-win) adımlarını başlatmaya.', dim: 'sonuc' },
+                    { text: 'Proje ekibi ve kilit paydaşlarla tanışıp ortak bir amaç duygusu ve açık iletişim zemini kurmaya.', dim: 'iliski' },
+                    { text: 'Proje takvimini, rol dağılımını, bütçe kalemlerini ve raporlama düzenini eksiksiz dokümante etmeye.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Başarısızlık Sonrası Tepki',
+                text: 'Üzerinde uzun süre çalıştığınız bir proje veya kampanya beklenen hedefin oldukça altında kaldı. İlk değerlendirmeniz nasıl olur?',
+                options: [
+                    { text: 'Duygusal tepkileri bir kenara bırakır, hangi varsayımın yanlış çıktığını verilerle tespit edip ders çıkarırım.', dim: 'analitik' },
+                    { text: 'Geçmişe takılıp kalmadan açığı kapatacak yeni bir aksiyon planı kurar ve hızla telafi etmeye odaklanırım.', dim: 'sonuc' },
+                    { text: 'Ekibin moralini koruyup suçlayıcı dilden kaçınırım; birlikte ne öğrendiğimizi konuşarak güveni tazelerim.', dim: 'iliski' },
+                    { text: 'Sürecin hangi aşamasında kontrol eksikliği yaşandığını inceler, gelecekteki projeler için standartları güncellerim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Toplantı Yönetimi',
+                text: 'Yönettiğiniz haftalık koordinasyon toplantısı 20. dakikada ana gündemden sapıp dağınık bir tartışmaya dönüştü. Ne yaparsınız?',
+                options: [
+                    { text: 'Tartışılan konunun temel problemle ilgisini sorgular, konuşmayı tekrar veriye ve ana soruya çekerim.', dim: 'analitik' },
+                    { text: 'Sözü nazikçe kesip zamanı hatırlatır, karar alınması gereken maddelere hızla geçerek aksiyonları netleştiririm.', dim: 'sonuc' },
+                    { text: 'Konuşanların fikrine değer verdiğimi belirtip bu konuyu ayrı bir oturumda ele almayı önererek herkesi memnun şekilde gündeme döndürürüm.', dim: 'iliski' },
+                    { text: 'Başlangıçta paylaşılan yazılı gündem maddelerini ve süre planını hatırlatarak sıradaki maddeye geçerim.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Uzun Vadeli Planlama',
+                text: 'Gelecek yılın strateji ve bütçe planlaması yapılırken masaya en çok hangi bakış açısını getirirsiniz?',
+                options: [
+                    { text: 'Sektör trendleri, rekabet projeksiyonları ve uzun vadeli büyüme kaldıraçlarını.', dim: 'analitik' },
+                    { text: 'İddialı ama ulaşılabilir büyüme hedeflerini ve performansı doğrudan artıracak ticari aksiyonları.', dim: 'sonuc' },
+                    { text: 'Ekibin gelişim ihtiyaçlarını, yetenek kazanımını ve müşteri memnuniyetini büyütecek yatırımları.', dim: 'iliski' },
+                    { text: 'Bütçe disiplini, kapasite planlaması, operasyonel sürdürülebilirlik ve ölçülebilir kontrol noktalarını.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'İkna Yaklaşımı',
+                text: 'Yeni bir uygulama konusunda direnç gösteren bir başka departman yöneticisini ikna etmeniz gerekiyor. Nasıl bir yol izlersiniz?',
+                options: [
+                    { text: 'Mevcut durumun gizli maliyetlerini ve yeni uygulamanın somut kazancını gösteren net bir karşılaştırma tablosu sunarım.', dim: 'analitik' },
+                    { text: 'Uygulamanın kendi departmanının hedeflerine ne kadar hızlı katkı sağlayacağını doğrudan ve net biçimde gösteririm.', dim: 'sonuc' },
+                    { text: 'Önce endişelerini samimiyetle dinler, kendi önerilerini de plana dahil ederek ortak sahiplenme yaratırım.', dim: 'iliski' },
+                    { text: 'Geçiş sürecinin mevcut işlerini aksatmayacağını gösteren adım adım, risksiz bir uygulama planı sunarım.', dim: 'sistem' }
+                ]
+            },
+            {
+                topic: 'Çapraz Departman İş Birliği',
+                text: 'Satış, operasyon ve finans ekiplerinin birlikte yürüteceği bir projede koordinasyon sorumluluğu sizde. En çok neye dikkat edersiniz?',
+                options: [
+                    { text: 'Üç departmanın çelişen önceliklerini ortak bir performans metriğinde buluşturmaya.', dim: 'analitik' },
+                    { text: 'Departmanlar arası bekleme sürelerini ortadan kaldırıp karar ve uygulama hızını yüksek tutmaya.', dim: 'sonuc' },
+                    { text: 'Ekipler arasında açık diyalog, karşılıklı anlayış ve güçlü bir ortak çalışma iklimi oluşturmaya.', dim: 'iliski' },
+                    { text: 'Her departmanın teslimat sınırlarını, onay akışlarını ve ortak çalışma takvimini net biçimde tanımlamaya.', dim: 'sistem' }
+                ]
+            }
+        ];
+
+        // Uygulama Durumu
+        let currentIndex = 0;
+        let preparedQuestions = [];
+        let userAnswers = [];
+
+        // DOM Elemanları
+        const startScreen = document.getElementById('start-screen');
+        const quizScreen = document.getElementById('quiz-screen');
+        const completeScreen = document.getElementById('complete-screen');
+        const reportScreen = document.getElementById('report-screen');
+
+        const participantInput = document.getElementById('participant-name');
+        const startBtn = document.getElementById('start-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const nextBtnText = document.getElementById('next-btn-text');
+
+        const questionCounter = document.getElementById('question-counter');
+        const topicBadge = document.getElementById('topic-badge');
+        const progressPercent = document.getElementById('progress-percent');
+        const progressBar = document.getElementById('progress-bar');
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+
+        const generateReportBtn = document.getElementById('generate-report-btn');
+        const reviewAnswersBtn = document.getElementById('review-answers-btn');
+
+        const reportDateEl = document.getElementById('report-date');
+        const reportParticipantEl = document.getElementById('report-participant');
+        const dominantTitleEl = document.getElementById('dominant-title');
+        const dominantScoreEl = document.getElementById('dominant-score');
+        const secondaryTitleEl = document.getElementById('secondary-title');
+        const secondaryScoreEl = document.getElementById('secondary-score');
+        const dimensionBarsEl = document.getElementById('dimension-bars');
+        const radarChartContainer = document.getElementById('radar-chart-container');
+        const profileSummaryText = document.getElementById('profile-summary-text');
+        const strengthsList = document.getElementById('strengths-list');
+        const blindspotsList = document.getElementById('blindspots-list');
+        const developmentContent = document.getElementById('development-content');
+        const environmentContent = document.getElementById('environment-content');
+
+        const printBtn = document.getElementById('print-btn');
+        const copySummaryBtn = document.getElementById('copy-summary-btn');
+        const copySummaryText = document.getElementById('copy-summary-text');
+        const restartBtn = document.getElementById('restart-btn');
+
+        /**
+         * Diziyi karıştırır (seçenek sırası tahmin edilmesin diye)
+         */
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        /**
+         * Envanteri başlatır
+         */
+        function startInventory() {
+            currentIndex = 0;
+            preparedQuestions = QUESTIONS.map(q => ({
+                topic: q.topic,
+                text: q.text,
+                options: shuffleArray(q.options)
+            }));
+            userAnswers = new Array(preparedQuestions.length).fill(null);
+
+            startScreen.classList.add('hidden');
+            completeScreen.classList.add('hidden');
+            reportScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+
+            renderQuestion();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /**
+         * Aktif soruyu ekrana çizer
+         */
+        function renderQuestion() {
+            const q = preparedQuestions[currentIndex];
+            const total = preparedQuestions.length;
+            const pct = Math.round(((currentIndex + 1) / total) * 100);
+
+            questionCounter.textContent = `Soru ${currentIndex + 1} / ${total}`;
+            topicBadge.textContent = q.topic;
+            progressPercent.textContent = `%${pct}`;
+            progressBar.style.width = `${pct}%`;
+            questionText.textContent = q.text;
+
+            optionsContainer.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const isSelected = userAnswers[currentIndex] === opt.dim;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.setAttribute('role', 'radio');
+                btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+
+                btn.className = `w-full text-left p-4 rounded-xl border-2 transition-all duration-150 flex items-start gap-3.5 active:scale-[0.99] ${
+                    isSelected
+                        ? 'border-teal-600 bg-teal-50/70 text-navy-900 font-semibold shadow-2xs'
+                        : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 text-slate-700 font-medium'
+                }`;
+
+                btn.innerHTML = `
+                    <span class="w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 transition-colors ${
+                        isSelected
+                            ? 'border-teal-600 bg-teal-600'
+                            : 'border-slate-300 bg-white'
+                    }">
+                        ${isSelected ? '<span class="w-2 h-2 rounded-full bg-white"></span>' : ''}
+                    </span>
+                    <span class="text-sm sm:text-base leading-relaxed">${opt.text}</span>
+                `;
+
+                btn.addEventListener('click', () => {
+                    userAnswers[currentIndex] = opt.dim;
+                    renderQuestion();
+                });
+
+                optionsContainer.appendChild(btn);
+            });
+
+            prevBtn.disabled = currentIndex === 0;
+            nextBtn.disabled = userAnswers[currentIndex] === null;
+            nextBtnText.textContent = currentIndex === total - 1 ? 'Testi Bitir' : 'Sonraki Soru';
+        }
+
+        function goPrev() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function goNext() {
+            if (userAnswers[currentIndex] === null) return;
+            if (currentIndex < preparedQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                // Tamamlanma / Raporla ekranına geç
+                quizScreen.classList.add('hidden');
+                completeScreen.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        /**
+         * 4 Eksenli Inline SVG Radar Grafiği Oluşturur
+         */
+        function renderRadarChart(scoresPct) {
+            const cx = 150;
+            const cy = 145;
+            const maxR = 88;
+
+            // Eksenler: Üst (Analitik), Sağ (Sonuç), Alt (İlişki), Sol (Sistem)
+            // En yüksek değerin okunaklı görünmesi için ölçek (max %60+ tam yarıçapa yaklaşsın)
+            const scaleVal = (pct) => {
+                const normalized = Math.min(100, Math.max(12, pct * 1.65));
+                return (normalized / 100) * maxR;
+            };
+
+            const rTop = scaleVal(scoresPct.analitik);
+            const rRight = scaleVal(scoresPct.sonuc);
+            const rBottom = scaleVal(scoresPct.iliski);
+            const rLeft = scaleVal(scoresPct.sistem);
+
+            const pTop = `${cx},${(cy - rTop).toFixed(1)}`;
+            const pRight = `${(cx + rRight).toFixed(1)},${cy}`;
+            const pBottom = `${cx},${(cy + rBottom).toFixed(1)}`;
+            const pLeft = `${(cx - rLeft).toFixed(1)},${cy}`;
+
+            const ringLevels = [0.25, 0.5, 0.75, 1];
+            const ringsSVG = ringLevels.map(lvl => {
+                const r = maxR * lvl;
+                return `<polygon points="${cx},${cy - r} ${cx + r},${cy} ${cx},${cy + r} ${cx - r},${cy}" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>`;
+            }).join('');
+
+            radarChartContainer.innerHTML = `
+                <svg viewBox="0 0 300 290" class="w-full h-auto" role="img" aria-label="4 boyutlu çalışma tarzı radar grafiği">
+                    <!-- Kılavuz Halkaları -->
+                    ${ringsSVG}
+
+                    <!-- Eksen Çizgileri -->
+                    <line x1="${cx}" y1="${cy - maxR}" x2="${cx}" y2="${cy + maxR}" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+                    <line x1="${cx - maxR}" y1="${cy}" x2="${cx + maxR}" y2="${cy}" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+                    <!-- Veri Çokgeni -->
+                    <polygon points="${pTop} ${pRight} ${pBottom} ${pLeft}" fill="#0d9488" fill-opacity="0.22" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+
+                    <!-- Veri Noktaları -->
+                    <circle cx="${cx}" cy="${(cy - rTop).toFixed(1)}" r="4.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5"/>
+                    <circle cx="${(cx + rRight).toFixed(1)}" cy="${cy}" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+                    <circle cx="${cx}" cy="${(cy + rBottom).toFixed(1)}" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+                    <circle cx="${(cx - rLeft).toFixed(1)}" cy="${cy}" r="4.5" fill="#475569" stroke="#ffffff" stroke-width="1.5"/>
+
+                    <!-- Eksen Etiketleri -->
+                    <text x="${cx}" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Stratejik &amp; Analitik</text>
+                    <text x="${cx}" y="40" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0d9488">%${scoresPct.analitik}</text>
+
+                    <text x="${cx + maxR + 10}" y="${cy - 4}" text-anchor="start" font-size="10.5" font-weight="700" fill="#0f172a">Sonuç</text>
+                    <text x="${cx + maxR + 10}" y="${cy + 10}" text-anchor="start" font-size="10.5" font-weight="600" fill="#059669">%${scoresPct.sonuc}</text>
+
+                    <text x="${cx}" y="${cy + maxR + 22}" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">İlişki &amp; Etki</text>
+                    <text x="${cx}" y="${cy + maxR + 36}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0d9488">%${scoresPct.iliski}</text>
+
+                    <text x="${cx - maxR - 10}" y="${cy - 4}" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">Sistem</text>
+                    <text x="${cx - maxR - 10}" y="${cy + 10}" text-anchor="end" font-size="10.5" font-weight="600" fill="#475569">%${scoresPct.sistem}</text>
+                </svg>
+            `;
+        }
+
+        /**
+         * Kişiselleştirilmiş Geri Bildirim Raporunu Üretir ve Gösterir
+         */
+        function generateReport() {
+            const counts = { analitik: 0, sonuc: 0, iliski: 0, sistem: 0 };
+            userAnswers.forEach(dim => {
+                if (counts[dim] !== undefined) counts[dim]++;
+            });
+
+            const total = preparedQuestions.length;
+            const scoresPct = {
+                analitik: Math.round((counts.analitik / total) * 100),
+                sonuc: Math.round((counts.sonuc / total) * 100),
+                iliski: Math.round((counts.iliski / total) * 100),
+                sistem: Math.round((counts.sistem / total) * 100)
+            };
+
+            // Sıralama (En yüksekten en düşüğe)
+            const ranked = Object.keys(counts)
+                .map(key => ({ key, count: counts[key], pct: scoresPct[key], meta: DIMENSIONS[key] }))
+                .sort((a, b) => b.count - a.count);
+
+            const dominant = ranked[0];
+            const secondary = ranked[1];
+            const lowest = ranked[ranked.length - 1];
+
+            // Tarih ve Katılımcı
+            const participantName = participantInput.value.trim() || 'Katılımcı';
+            const todayFormatted = new Intl.DateTimeFormat('tr-TR', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            }).format(new Date());
+
+            reportDateEl.textContent = todayFormatted;
+            reportParticipantEl.textContent = participantName;
+
+            // Baskın ve Destekleyici Rozetler
+            dominantTitleEl.textContent = dominant.meta.name;
+            dominantScoreEl.textContent = `Ağırlık: %${dominant.pct} (${dominant.count} / ${total} senaryo)`;
+
+            secondaryTitleEl.textContent = secondary.meta.name;
+            secondaryScoreEl.textContent = `Ağırlık: %${secondary.pct} (${secondary.count} / ${total} senaryo)`;
+
+            // Yatay Yüzde Çubukları
+            dimensionBarsEl.innerHTML = '';
+            ranked.forEach(item => {
+                const row = document.createElement('div');
+                row.innerHTML = `
+                    <div class="flex items-center justify-between text-xs sm:text-sm mb-1.5">
+                        <span class="font-semibold text-navy-900">${item.meta.name}</span>
+                        <span class="font-bold text-slate-700">%${item.pct}</span>
+                    </div>
+                    <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                        <div class="print-exact bar-animate ${item.meta.barClass} h-2.5 rounded-full" style="width: 0%" data-target="${item.pct}%"></div>
+                    </div>
+                `;
+                dimensionBarsEl.appendChild(row);
+            });
+
+            // Radar Grafiği
+            renderRadarChart(scoresPct);
+
+            // Genel Profil Özeti (Baskın + Destekleyici kombinasyonu)
+            const isBalanced = (dominant.pct - secondary.pct) <= 10;
+            const comboSentence = isBalanced
+                ? `Destekleyici profiliniz olan <strong>${secondary.meta.name} (%${secondary.pct})</strong> eğiliminiz baskın profilinize oldukça yakın. Bu durum size duruma göre strateji değiştirebilen çok yönlü ve dengeli bir çalışma esnekliği kazandırıyor.`
+                : `İkinci sırada yer alan <strong>${secondary.meta.name} (%${secondary.pct})</strong> eğiliminiz, baskın tarzınızı tamamlayan güçlü bir destek mekanizması olarak çalışıyor ve kararlarınızı tek boyutlu olmaktan koruyor.`;
+
+            profileSummaryText.innerHTML = `${dominant.meta.summaryCore} ${comboSentence}`;
+
+            // Güçlü Yönler (Baskın profilden 3 + Destekleyiciden 1)
+            const combinedStrengths = [
+                ...dominant.meta.strengths.slice(0, 3),
+                secondary.meta.strengths[0]
+            ];
+            strengthsList.innerHTML = combinedStrengths.map(item => `
+                <li class="flex items-start gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mt-2 shrink-0"></span>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            // Kör Noktalar
+            blindspotsList.innerHTML = dominant.meta.blindspots.map(item => `
+                <li class="flex items-start gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600 mt-2 shrink-0"></span>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            // Gelişim Alanları ve Somut Eylem Önerileri (Baskın kör nokta + En düşük boyut)
+            developmentContent.innerHTML = `
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <div class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-1">1. Baskın Profil Dengeleme Önerisi</div>
+                    <p>${dominant.meta.dominantAction}</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">2. En Düşük Puanlı Boyut İçin Gelişim Odağı: ${lowest.meta.lowestGapTitle} (%${lowest.pct})</div>
+                    <p>${lowest.meta.lowestGapAction}</p>
+                </div>
+            `;
+
+            // İdeal Çalışma Ortamı ve İletişim Tarzı
+            environmentContent.innerHTML = `
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <div class="font-bold text-navy-900 mb-1.5">İdeal Çalışma Ortamınız</div>
+                    <p>${dominant.meta.idealEnv}</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <div class="font-bold text-navy-900 mb-1.5">Doğal İletişim Tarzınız</div>
+                    <p>${dominant.meta.commStyle}</p>
+                </div>
+            `;
+
+            // LinkedIn Paylaşım Metni
+            const linkedinText = `Profesyonel Kişilik Envanteri sonucum: Baskın Profil: ${dominant.meta.name} (%${dominant.pct}) | Destekleyici: ${secondary.meta.name} (%${secondary.pct})`;
+            copySummaryBtn.onclick = () => copyToClipboard(linkedinText);
+
+            // Ekran Geçişi
+            completeScreen.classList.add('hidden');
+            reportScreen.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Çubuk Animasyonu
+            setTimeout(() => {
+                document.querySelectorAll('.bar-animate').forEach(el => {
+                    el.style.width = el.getAttribute('data-target');
+                });
+            }, 60);
+        }
+
+        /**
+         * Panoya kopyalama (iFrame uyumlu)
+         */
+        function copyToClipboard(text) {
+            try {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                textArea.style.top = '0';
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+
+                const originalText = 'LinkedIn İçin Özeti Kopyala';
+                copySummaryText.textContent = 'Kopyalandı ✓';
+                copySummaryBtn.classList.remove('bg-teal-700', 'hover:bg-teal-800');
+                copySummaryBtn.classList.add('bg-emerald-600', 'hover:bg-emerald-700');
+
+                setTimeout(() => {
+                    copySummaryText.textContent = originalText;
+                    copySummaryBtn.classList.remove('bg-emerald-600', 'hover:bg-emerald-700');
+                    copySummaryBtn.classList.add('bg-teal-700', 'hover:bg-teal-800');
+                }, 2200);
+            } catch (err) {
+                console.error('Kopyalama başarısız:', err);
+            }
+        }
+
+        // Olay Dinleyicileri
+        startBtn.addEventListener('click', startInventory);
+        prevBtn.addEventListener('click', goPrev);
+        nextBtn.addEventListener('click', goNext);
+        generateReportBtn.addEventListener('click', generateReport);
+        reviewAnswersBtn.addEventListener('click', () => {
+            completeScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            renderQuestion();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        printBtn.addEventListener('click', () => window.print());
+        restartBtn.addEventListener('click', () => {
+            reportScreen.classList.add('hidden');
+            startScreen.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
